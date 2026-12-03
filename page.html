@@ -5,7 +5,7 @@
   Copyright © 2026 詹宗龍（臺中明道中學）. All rights reserved.
   【引用來源】
   網頁中使用之圖片蒐集自網路，著作權屬各原權利人，僅限於教學使用。
-  臺羅字型使用「豆腐烏 Tauhu Oo」（https://tauhu.tw/），依 SIL Open Font License 1.1 授權。
+  臺羅字型使用「豆腐烏 Tauhu Oo 20.05」子集（https://tauhu.tw/ ，SIL Open Font License 1.1，見 fonts/OFL.txt）。
   本網頁之程式碼、版面與教案設計著作權屬詹宗龍所有，僅供非營利之教育教學使用；前述引用之他人作品，著作權仍屬各原權利人。
   未經著作權人書面授權，不得重製、改作、散布或修改本網頁之全部或一部分。
 -->
@@ -15,14 +15,19 @@
     <meta name="author" content="詹宗龍（臺中明道中學）">
     <meta name="copyright" content="© 2026 詹宗龍（臺中明道中學）。保留一切權利。">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--RANDOMSPEED-->
+<link rel="preload" href="fonts/tauhu-oo-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/image-jpg.webp" media="(orientation:landscape)" fetchpriority="high">
+<link rel="preload" as="image" href="img/image.webp" media="(orientation:portrait)" fetchpriority="high">
+<style>@font-face{font-family:TauhuOoSub;src:url(fonts/tauhu-oo-sub.woff2) format("woff2");font-weight:400;font-display:swap}</style>
     <title>運動亂數</title>
-    <link href="https://tauhu.tw/tauhu-oo.css" rel="stylesheet">
+    
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: tauhu-oo, sans-serif;
+            font-family: TauhuOoSub, tauhu-oo, sans-serif;
             user-select: none;
             -webkit-user-select: none;
             -moz-user-select: none;
@@ -48,7 +53,7 @@
         /* 橫式螢幕使用 pic.png */
         @media screen and (orientation: landscape) {
             #game-container {
-                background-image: url("img/image.jpg");
+                background-image: url("img/image-jpg.webp");
                 background-size: 100% 100%;
             }
         }
@@ -56,7 +61,7 @@
         /* 直式螢幕使用 pic2.png */
         @media screen and (orientation: portrait) {
             #game-container {
-                background-image: url("img/image.png");
+                background-image: url("img/image.webp");
             }
         }
 
@@ -324,32 +329,32 @@
     <div id="game-container">
 
                 <div class="slide" data-id="1">
-            <img src="img/1.jpg" alt="slide 1" class="slide-image">
+            <img src="img/1.webp" alt="slide 1" class="slide-image">
             <div class="slide-text">kha-kiû</div>
         </div>
 
         <div class="slide" data-id="2">
-            <img src="img/2.jpg" alt="slide 2" class="slide-image">
+            <img src="img/2.webp" alt="slide 2" class="slide-image">
             <div class="slide-text">at-tshiú-pà</div>
         </div>
 
         <div class="slide" data-id="3">
-            <img src="img/3.jpg" alt="slide 3" class="slide-image">
+            <img src="img/3.webp" alt="slide 3" class="slide-image">
             <div class="slide-text">iá-kiû</div>
         </div>
 
         <div class="slide" data-id="4">
-            <img src="img/3.jpg" alt="slide 4" class="slide-image">
+            <img src="img/3.webp" alt="slide 4" class="slide-image">
             <div class="slide-text">pāng-kiû</div>
         </div>
 
         <div class="slide" data-id="5">
-            <img src="img/5.jpg" alt="slide 5" class="slide-image">
+            <img src="img/5.webp" alt="slide 5" class="slide-image">
             <div class="slide-text">jiû/liû-tō</div>
         </div>
 
         <div class="slide" data-id="6">
-            <img src="img/6.jpg" alt="slide 6" class="slide-image">
+            <img src="img/6.webp" alt="slide 6" class="slide-image">
             <div class="slide-text">khiā-bé-sè/sì</div>
         </div>
 
@@ -369,17 +374,17 @@
         </div>
 
         <div class="slide" data-id="10">
-            <img src="img/10.jpg" alt="slide 10" class="slide-image">
+            <img src="img/10.webp" alt="slide 10" class="slide-image">
             <div class="slide-text">khiú/giú-tuā-soh</div>
         </div>
 
         <div class="slide" data-id="11">
-            <img src="img/11.jpg" alt="slide 11" class="slide-image">
+            <img src="img/11.webp" alt="slide 11" class="slide-image">
             <div class="slide-text">kiû-pue/pe</div>
         </div>
 
         <div class="slide" data-id="12">
-            <img src="img/12.jpg" alt="slide 12" class="slide-image">
+            <img src="img/12.webp" alt="slide 12" class="slide-image">
             <div class="slide-text">kiû-tshuê/tshê</div>
         </div>
 
@@ -389,12 +394,12 @@
         </div>
 
         <div class="slide" data-id="14">
-            <img src="img/14.jpg" alt="slide 14" class="slide-image">
+            <img src="img/14.webp" alt="slide 14" class="slide-image">
             <div class="slide-text">ma-lá-sóng</div>
         </div>
 
         <div class="slide" data-id="15">
-            <img src="img/15.jpg" alt="slide 15" class="slide-image">
+            <img src="img/15.webp" alt="slide 15" class="slide-image">
             <div class="slide-text">nâ-kiû</div>
         </div>
 
@@ -409,107 +414,107 @@
         </div>
 
         <div class="slide" data-id="18">
-            <img src="img/18.jpg" alt="slide 18" class="slide-image">
+            <img src="img/18.webp" alt="slide 18" class="slide-image">
             <div class="slide-text">pê-lîng-tsûn</div>
         </div>
 
         <div class="slide" data-id="19">
-            <img src="img/19.jpg" alt="slide 19" class="slide-image">
+            <img src="img/19.webp" alt="slide 19" class="slide-image">
             <div class="slide-text">peh-suann</div>
         </div>
 
         <div class="slide" data-id="20">
-            <img src="img/20.jpg" alt="slide 20" class="slide-image">
+            <img src="img/20.webp" alt="slide 20" class="slide-image">
             <div class="slide-text">pháu-bé</div>
         </div>
 
         <div class="slide" data-id="21">
-            <img src="img/20.jpg" alt="slide 21" class="slide-image">
+            <img src="img/20.webp" alt="slide 21" class="slide-image">
             <div class="slide-text">tsáu-bé</div>
         </div>
 
         <div class="slide" data-id="22">
-            <img src="img/22.jpg" alt="slide 22" class="slide-image">
+            <img src="img/22.webp" alt="slide 22" class="slide-image">
             <div class="slide-text">toh-kiû</div>
         </div>
 
         <div class="slide" data-id="23">
-            <img src="img/22.jpg" alt="slide 23" class="slide-image">
+            <img src="img/22.webp" alt="slide 23" class="slide-image">
             <div class="slide-text">phi̋n-phóng</div>
         </div>
 
         <div class="slide" data-id="24">
-            <img src="img/24.jpg" alt="slide 24" class="slide-image">
+            <img src="img/24.webp" alt="slide 24" class="slide-image">
             <div class="slide-text">sio-ián</div>
         </div>
 
         <div class="slide" data-id="25">
-            <img src="img/25.jpg" alt="slide 25" class="slide-image">
+            <img src="img/25.webp" alt="slide 25" class="slide-image">
             <div class="slide-text">thài-ki̍k-kûn</div>
         </div>
 
         <div class="slide" data-id="26">
-            <img src="img/26.jpg" alt="slide 26" class="slide-image">
+            <img src="img/26.webp" alt="slide 26" class="slide-image">
             <div class="slide-text">thé-tshau</div>
         </div>
 
         <div class="slide" data-id="27">
-            <img src="img/27.jpg" alt="slide 27" class="slide-image">
+            <img src="img/27.webp" alt="slide 27" class="slide-image">
             <div class="slide-text">thiah-thuí</div>
         </div>
 
         <div class="slide" data-id="28">
-            <img src="img/28.jpg" alt="slide 28" class="slide-image">
+            <img src="img/28.webp" alt="slide 28" class="slide-image">
             <div class="slide-text">ió-gà</div>
         </div>
 
         <div class="slide" data-id="29">
-            <img src="img/29.jpg" alt="slide 29" class="slide-image">
+            <img src="img/29.webp" alt="slide 29" class="slide-image">
             <div class="slide-text">thiàu-kuân</div>
         </div>
 
         <div class="slide" data-id="30">
-            <img src="img/30.jpg" alt="slide 30" class="slide-image">
+            <img src="img/30.webp" alt="slide 30" class="slide-image">
             <div class="slide-text">tōng-kiû</div>
         </div>
 
         <div class="slide" data-id="31">
-            <img src="img/30.jpg" alt="slide 31" class="slide-image">
+            <img src="img/30.webp" alt="slide 31" class="slide-image">
             <div class="slide-text">lòng-kiû</div>
         </div>
 
         <div class="slide" data-id="32">
-            <img src="img/32.jpg" alt="slide 32" class="slide-image">
+            <img src="img/32.webp" alt="slide 32" class="slide-image">
             <div class="slide-text">tshàng-tsuí-bī</div>
         </div>
 
         <div class="slide" data-id="33">
-            <img src="img/33.jpg" alt="slide 33" class="slide-image">
+            <img src="img/33.webp" alt="slide 33" class="slide-image">
             <div class="slide-text">pha-liàn/lìn-táu</div>
         </div>
 
         <div class="slide" data-id="34">
-            <img src="img/33.jpg" alt="slide 34" class="slide-image">
+            <img src="img/33.webp" alt="slide 34" class="slide-image">
             <div class="slide-text">pha-tshia-lin</div>
         </div>
 
         <div class="slide" data-id="35">
-            <img src="img/33.jpg" alt="slide 35" class="slide-image">
+            <img src="img/33.webp" alt="slide 35" class="slide-image">
             <div class="slide-text">pha-kî-lîn</div>
         </div>
 
         <div class="slide" data-id="36">
-            <img src="img/33.jpg" alt="slide 36" class="slide-image">
+            <img src="img/33.webp" alt="slide 36" class="slide-image">
             <div class="slide-text">tshia-pùn-táu</div>
         </div>
 
         <div class="slide" data-id="37">
-            <img src="img/33.jpg" alt="slide 37" class="slide-image">
+            <img src="img/33.webp" alt="slide 37" class="slide-image">
             <div class="slide-text">tshia-liàn-táu</div>
         </div>
 
         <div class="slide" data-id="38">
-            <img src="img/38.jpg" alt="slide 38" class="slide-image">
+            <img src="img/38.webp" alt="slide 38" class="slide-image">
             <div class="slide-text">hàinn-tshian-tshiu</div>
         </div>
 
@@ -524,7 +529,7 @@
         </div>
 
         <div class="slide" data-id="41">
-            <img src="img/41.jpg" alt="slide 41" class="slide-image">
+            <img src="img/41.webp" alt="slide 41" class="slide-image">
             <div class="slide-text">phan-giâm/gâm</div>
         </div>
 
@@ -538,7 +543,7 @@
     <!-- 台羅拼音表全螢幕顯示 -->
     <div id="copyright-bar">© 2026 詹宗龍（臺中明道中學）</div>
     <div id="tailo-overlay">
-        <img id="tailo-image" src="img/tailo-image.png?v=2" alt="台羅拼音表">
+        <img id="tailo-image" src="img/tailo-image.webp?v=2" alt="台羅拼音表">
         <div id="tailo-close-btn">返回</div>
     </div>
 
@@ -691,6 +696,6 @@
         showSlide(0);
         updateStatus();
     </script>
-<script>/* 預載圖片（拆圖版新增；不影響版面與流程） */window.addEventListener("load",function(){try{["img/1.jpg", "img/10.jpg", "img/11.jpg", "img/12.jpg", "img/13.gif", "img/14.jpg", "img/15.jpg", "img/16.gif", "img/18.jpg", "img/19.jpg", "img/2.jpg", "img/20.jpg", "img/22.jpg", "img/24.jpg", "img/25.jpg", "img/26.jpg", "img/27.jpg", "img/28.jpg", "img/29.jpg", "img/3.jpg", "img/30.jpg", "img/32.jpg", "img/33.jpg", "img/38.jpg", "img/39.gif", "img/41.jpg", "img/5.jpg", "img/6.jpg", "img/7.gif", "img/image.jpg", "img/image.png", "img/tailo-image.png?v=2"].forEach(function(u){var i=new Image();i.src=u;});}catch(e){}});</script>
+<script>/* 預載圖片（拆圖版新增；不影響版面與流程） */window.addEventListener("load",function(){try{["img/1.webp", "img/10.webp", "img/11.webp", "img/12.webp", "img/13.gif", "img/14.webp", "img/15.webp", "img/16.gif", "img/18.webp", "img/19.webp", "img/2.webp", "img/20.webp", "img/22.webp", "img/24.webp", "img/25.webp", "img/26.webp", "img/27.webp", "img/28.webp", "img/29.webp", "img/3.webp", "img/30.webp", "img/32.webp", "img/33.webp", "img/38.webp", "img/39.gif", "img/41.webp", "img/5.webp", "img/6.webp", "img/7.gif", "img/image-jpg.webp", "img/image.webp", "img/tailo-image.webp?v=2"].forEach(function(u){var i=new Image();i.src=u;});}catch(e){}});</script>
 </body>
 </html>
